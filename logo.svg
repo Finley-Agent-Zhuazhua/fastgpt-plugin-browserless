@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Browserless</title>
+  <desc id="desc">A blue browser window with a cloud</desc>
+  <rect width="64" height="64" rx="14" fill="#146ef5"/>
+  <rect x="10" y="13" width="44" height="34" rx="5" fill="#fff"/>
+  <circle cx="17" cy="20" r="2.5" fill="#146ef5"/>
+  <circle cx="24" cy="20" r="2.5" fill="#64b5f6"/>
+  <path d="M19 39c0-4.4 3.6-8 8-8 1.1-4.2 4.9-7 9.2-7 5.2 0 9.5 4.2 9.5 9.4 0 .5 0 1-.1 1.5h1.1a4.5 4.5 0 0 1 0 9H25.5A6.5 6.5 0 0 1 19 39Z" fill="#146ef5"/>
+  <path d="M28 38h14" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+</svg>
